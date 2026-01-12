@@ -1,0 +1,726 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Supplements\\Supplements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\addresses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\addresses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\data\\supplementscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\data\\supplementscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\addressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\addressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\repository\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\repository\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Supplements\\Supplements\\Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\updateaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\updateaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\addressresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\addressresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\createaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\createaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\repository\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\repository\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\updatereviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\updatereviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\reviewresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\reviewresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\reviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\reviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\searchproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\searchproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\repository\\productsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\repository\\productsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\iproductsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\iproductsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\models\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\models\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\migrations\\20260109130159_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\migrations\\20260109130159_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\data\\seeders\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\data\\seeders\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|d:\\supplements\\supplements\\supplements\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B3F02-A9B5-446F-B56D-E192D7312CA0}|Supplements\\Supplements.csproj|solutionrelative:supplements\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\UsersController.cs*",
+              "RelativeToolTip": "Supplements\\Controllers\\UsersController.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:46:11.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAcwGQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:41:50.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CheckoutDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CheckoutDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\CheckoutDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CheckoutDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\CheckoutDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:43:29.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddressesController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\AddressesController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\AddressesController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\AddressesController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\AddressesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvy4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:01:13.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddressRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Repository\\AddressRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Repository\\AddressRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Repository\\AddressRepository.cs",
+              "RelativeToolTip": "Supplements\\Repository\\AddressRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:53:35.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Addresses.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\Addresses.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\Addresses.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\Addresses.cs",
+              "RelativeToolTip": "Supplements\\Models\\Addresses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:44:28.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\Orders.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\Orders.cs",
+              "RelativeToolTip": "Supplements\\Models\\Orders.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T16:01:31.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SupplementsContext.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Data\\SupplementsContext.cs",
+              "RelativeDocumentMoniker": "Supplements\\Data\\SupplementsContext.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Data\\SupplementsContext.cs",
+              "RelativeToolTip": "Supplements\\Data\\SupplementsContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:47:31.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Supplements\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:46:53.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAddressRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IAddressRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\IAddressRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IAddressRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\IAddressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:52:14.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260112093944_AddAddressToOrders.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs",
+              "RelativeDocumentMoniker": "Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs",
+              "RelativeToolTip": "Supplements\\Migrations\\20260112093944_AddAddressToOrders.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:39:44.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateAddressDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\UpdateAddressDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\UpdateAddressDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\UpdateAddressDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\UpdateAddressDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:19:09.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddressResponseDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\AddressResponseDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\AddressResponseDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\AddressResponseDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\AddressResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:51:27.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateAddressDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CreateAddressDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\CreateAddressDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CreateAddressDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\CreateAddressDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:50:41.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Program.cs",
+              "RelativeDocumentMoniker": "Supplements\\Program.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Program.cs",
+              "RelativeToolTip": "Supplements\\Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAGYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:21:50.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\ReviewsController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAcwEgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T16:44:39.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Repository\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Repository\\ReviewRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Repository\\ReviewRepository.cs",
+              "RelativeToolTip": "Supplements\\Repository\\ReviewRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T16:32:02.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\IReviewRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IReviewRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\IReviewRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T16:26:25.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\IOrderRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IOrderRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\IOrderRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:38:59.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Repository\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Repository\\OrderRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Repository\\OrderRepository.cs",
+              "RelativeToolTip": "Supplements\\Repository\\OrderRepository.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA7wD0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:50:25.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\Categories.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\Categories.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\Categories.cs",
+              "RelativeToolTip": "Supplements\\Models\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:15:15.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateReviewDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\UpdateReviewDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\UpdateReviewDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\UpdateReviewDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\UpdateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T17:55:29.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\CreateReviewDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CreateReviewDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T16:41:52.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReviewResponseDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\ReviewResponseDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\ReviewResponseDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\ReviewResponseDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\ReviewResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T16:43:26.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\SearchController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T15:26:21.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SearchProductDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\SearchProductDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\SearchProductDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\SearchProductDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\SearchProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T15:25:07.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductSearchRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Repository\\ProductSearchRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Repository\\ProductSearchRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Repository\\ProductSearchRepository.cs",
+              "RelativeToolTip": "Supplements\\Repository\\ProductSearchRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T15:18:41.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProductSearchRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IProductSearchRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\IProductSearchRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IProductSearchRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\IProductSearchRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T15:16:33.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwFYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:52:12.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Reviews.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\Reviews.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\Reviews.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\Reviews.cs",
+              "RelativeToolTip": "Supplements\\Models\\Reviews.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T16:10:58.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\CartItemDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\CartItemDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\CartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:17:11.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddToCartDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\AddToCartDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\AddToCartDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\AddToCartDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\AddToCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:06:12.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItems.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Models\\OrderItems.cs",
+              "RelativeDocumentMoniker": "Supplements\\Models\\OrderItems.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Models\\OrderItems.cs",
+              "RelativeToolTip": "Supplements\\Models\\OrderItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T16:47:37.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260109130159_v1.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Migrations\\20260109130159_v1.cs",
+              "RelativeDocumentMoniker": "Supplements\\Migrations\\20260109130159_v1.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Migrations\\20260109130159_v1.cs",
+              "RelativeToolTip": "Supplements\\Migrations\\20260109130159_v1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:02:00.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\ICategoryRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\ICategoryRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:39:03.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Interface\\IProductRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Interface\\IProductRepository.cs",
+              "RelativeToolTip": "Supplements\\Interface\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:13:47.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Supplements\\Repository\\CategoryRepository.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "Supplements\\Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwCcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:49:20.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\appsettings.json",
+              "RelativeDocumentMoniker": "Supplements\\appsettings.json",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\appsettings.json",
+              "RelativeToolTip": "Supplements\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T09:21:44.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Data\\Seeders\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "Supplements\\Data\\Seeders\\IdentitySeeder.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Data\\Seeders\\IdentitySeeder.cs",
+              "RelativeToolTip": "Supplements\\Data\\Seeders\\IdentitySeeder.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:18:02.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Supplements\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Supplements\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwFUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:15:24.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\ResetPasswordDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\ResetPasswordDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:28:29.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Supplements\\Dtos\\RegisterDto.cs",
+              "ToolTip": "D:\\Supplements\\Supplements\\Supplements\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "Supplements\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:37:11.193Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
